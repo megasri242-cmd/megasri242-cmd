@@ -1,35 +1,47 @@
-## Hi there 👋
-
-<!--
-**megasri242-cmd/megasri242-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 <h1 align="center">Hi 👋, I'm Megasri M</h1>
 
-<h3 align="center">MCA Graduate | Aspiring Front End Developer</h3>
+<h3 align="center">MCA Graduate | Aspiring Full Stack Developer</h3>
+
+<p align="center">
+  🤎 Dream it. Code it. Achieve it. 🤎
+</p>
 
 ---
 
-### 👩‍💻 About Me
+## 🌸 About Me
 
-- 🎓 MCA Graduate - 2026
-- 💻 Interested in Front End Development
-- 🌱 Learning React.js and Python
-- 🚀 Interested in building real-world projects
-- 🎯 Goal: To become a skilled Software Developer
+- 🎓 MCA Graduate (2026)
+- 💻 Interested in Full Stack Development
+- 🌱 Learning React.js, Python and Node.js
+- 🚀 Passionate about building web applications
+- 🎯 Goal: Become a skilled Full Stack Developer
 
-### 🛠️ Technical Skills
+## 💻 Technical Skills
 
 - HTML
 - CSS
 - JavaScript
 - React.js
 - Python
+- Node.js
 - MySQL
 - Git & GitHub
 
+## 🚀 My Projects
 
-### 📫 Connect With Me
+- MyMind – Personal Diary Application
+- BlockCare – Blockchain-Based Medical Data Management
+- Bus Ticket Payment System
 
-- LinkedIn: linkedin.com/in/megasri-m-824a5834b 
-- Email: megasri242@gmail.com
-- GitHub: https://github.com/megasri242-cmd
+## 🌷 My Goals
+
+- Learn new technologies
+- Build real-world projects
+- Improve coding skills
+- Grow as a developer
+
+---
+
+<p align="center">
+  Thank you for visiting my profile! 💗
+</p>
