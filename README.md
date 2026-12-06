@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Ai banner.jpeg" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Megasri M</h1>
 
 <h3 align="center">MCA Graduate | Aspiring Full Stack Developer</h3>
