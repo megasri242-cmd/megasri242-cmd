@@ -22,15 +22,11 @@
 
 ## 💻 Technical Skills
 
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Python
-- Node.js
-- MySQL
-- Git & GitHub
+-<h2 align="center">💻 Technical Skills</h2>
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,mysql,git,github,vscode" />
+</p>
 ## 🚀 My Projects
 
 - MyMind – Personal Diary Application
