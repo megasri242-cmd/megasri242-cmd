@@ -40,3 +40,15 @@
 <p align="center">
   Thank you for visiting my profile! 💗
 </p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=megasri242-cmd&show_icons=true&theme=rose_pine" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=megasri242-cmd&theme=rose_pine" width="48%" />
+</p>
