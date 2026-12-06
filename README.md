@@ -27,11 +27,6 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,mysql,git,github,vscode" />
 </p>
-## 🚀 My Projects
-
-- MyMind – Personal Diary Application
-- BlockCare – Blockchain-Based Medical Data Management
-- Bus Ticket Payment System
 
 ## 🌷 My Goals
 
