@@ -40,21 +40,9 @@
 
 ---
 
-<p align="center">
-  Thank you for visiting my profile! 💗
-</p>
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=megasri242-cmd&show_icons=true&theme=rose_pine" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=megasri242-cmd&theme=rose_pine" width="48%" />
-</p>
 
 
 ## 🚀 My Featured Projects
@@ -120,19 +108,23 @@
   <img src="https://komarev.com/ghpvc/?username=Megasri242-cmd&label=Profile%20Views&color=ff69b4&style=flat" />
 </p>
 
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=megasri242-cmd&show_icons=true&theme=rose_pine" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=megasri242-cmd&theme=rose_pine" width="48%" />
+</p>
+
+
 <p align="center">
   🤎 Thanks for visiting my GitHub profile!
 </p>
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=megasri242-cmd&show_icons=true&theme=rose" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=megasri242-cmd&theme=rose" />
-</p>
 
 
 
